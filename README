@@ -1,0 +1,28 @@
+# AutoValue AI 🚗
+
+### AI-Powered Vehicle Value Estimation
+
+AutoValue AI is an intelligent web application designed to estimate the market value of vehicles using Artificial Intelligence.
+
+## Features
+- Vehicle price estimation
+- Vehicle brand and model selection
+- Year and mileage details
+- Simple user-friendly interface
+- AI-powered estimation concept
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Artificial Intelligence
+
+## Project Preview
+
+![AutoValue AI](AutoValue_AI_Preview.png)
+
+## Objective
+To make vehicle value estimation easier, faster, and more accessible.
+
+## Developer
+Created as a Data Science project.
